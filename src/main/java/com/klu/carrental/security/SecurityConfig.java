@@ -39,7 +39,7 @@ public class SecurityConfig {
 
                 // Public endpoints
                 .requestMatchers(
-                    "/", "/index.html",
+                    "/", "/index.html", "/health",
                     "/auth/**",
                     "/api/products/**",
                     "/api/payments/**",

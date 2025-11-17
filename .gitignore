@@ -31,3 +31,12 @@ build/
 
 ### VS Code ###
 .vscode/
+
+### Docker ###
+*.log
+.docker/
+docker-compose.override.yml
+
+### Environment ###
+.env
+.env.local
